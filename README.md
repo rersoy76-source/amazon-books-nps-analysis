@@ -48,6 +48,8 @@ survey data from July to September 2025.
 | August 2025 | 44.23 | 1,456 |
 | September 2025 | 40.74 | 1,269 |
 
+![Monthly NPS Trend](AMAZON%20monthly_nps_trend.png)
+
 ## Key Findings
 
 - NPS declined continuously throughout the analysis period.
